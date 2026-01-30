@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+anyio
+starlette
+typing-extensions
+annotated-types
+pydantic-core
+typing-inspection
