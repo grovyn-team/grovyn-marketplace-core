@@ -7,3 +7,15 @@ typing-extensions
 annotated-types
 pydantic-core
 typing-inspection
+sqlalchemy
+psycopg2-binary
+alembic
+python-multipart
+passlib
+sqlalchemy
+sqlalchemy.orm
+dotenv
+email-validator
+bcrypt
+python-jose[cryptography]
+
